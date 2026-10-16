@@ -73,4 +73,4 @@ I enjoy working on projects that solve real problems. Whether it is building off
     <img src="https://img.shields.io/badge/Let's%20connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
-```eof
+
