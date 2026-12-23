@@ -14,7 +14,7 @@
 
 ### About Me
 
-I am a second-year Computer Engineering student at Istanbul Technical University. I have taken on software, hardware, avionics, and team leadership responsibilities in air defense, autonomous unmanned ground vehicle, and rocketry projects. My experience includes simulation and mission planning with Gazebo and MissionPlanner, as well as system integration using Ubuntu, Docker, and Git. I am interested in applying my hands-on engineering experience to FPV drone technology and autonomous flight systems.
+I’m a Computer Engineering student at Istanbul Technical University. I’ve contributed to avionics integration and autonomous vehicle projects, and coordinated an 11-person rocket team.
 
 ### Experience & Projects
 
