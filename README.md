@@ -1,63 +1,61 @@
 <h1 align="center">Halil İbrahim Yesirci</h1>
 <p align="center">
-  Computer Engineering @ Istanbul Technical University<br/>
-  Robotics · Applied Machine Learning · Developer Tools
+  Computer Engineering Student @ Istanbul Technical University<br/>
+  Unmanned Systems · Avionics · Embedded Software
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/halil-ibrahim-yesirci000/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <img src="https://img.shields.io/badge/Focus-Robotics%20%7C%20AI-1e2327?style=flat-square" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Focus-Unmanned%20Systems%20%7C%20Avionics-1e2327?style=flat-square" alt="Focus"/>
   <img src="https://img.shields.io/badge/Based%20in-T%C3%BCrkiye-E30A17?style=flat-square" alt="Location"/>
 </p>
 
 ### About Me
 
-I am a Computer Engineering student focused on building intelligent systems and practical developer tools. My background includes developing autonomous capabilities for unmanned aerial and ground vehicles. Recently, I have been shifting my focus toward modern robotics simulations and local AI integrations.
+I am a second-year Computer Engineering student at Istanbul Technical University. I have taken on software, hardware, avionics, and team leadership responsibilities in air defense, autonomous unmanned ground vehicle, and rocketry projects. My experience includes simulation and mission planning with Gazebo and MissionPlanner, as well as system integration using Ubuntu, Docker, and Git. I am interested in applying my hands-on engineering experience to FPV drone technology and autonomous flight systems.
 
-I enjoy working on projects that solve real problems. Whether it is building offline RAG systems, creating workflow tools for developers, or testing control algorithms in simulation, I care about writing clean, reliable, and deployable code.
+### Experience & Projects
 
-**What I've been working on recently:**
-*   Exploring and building tools around the Model Context Protocol (MCP) for local LLMs.
-*   Creating continuous integration workflows and recipes for ROS 2 Jazzy and Gazebo Harmonic.
-*   Developing browser extensions and productivity tools using TypeScript.
-*   Deepening my knowledge in applied machine learning and data processing architectures.
+**Active Team Member — Vefa Aviation Unmanned Systems Team** · 2026–Present
+* Designed the first prototype of an SMD PCB for a scientific payload using KiCad and initiated its production.
+* Researched the scientific payload to define its mission scenario and measurement requirements.
+* Responsible for embedded software development and preparing integration and testing after board production.
 
-### Experience
+**Former Team Captain — VULPES Rocket Team (TEKNOFEST Medium-Altitude Rocket Competition)** · 2025
+* Coordinated the technical work of an 11-member rocket team and led preparations for a flight-ready rocket.
+* Responsible for avionics hardware-software integration and the ground-station GUI.
+* Coordinated preliminary and critical design reporting; the team placed 17th and 6th, respectively.
 
-**Autonomous Systems Developer**
-*Background in Student Robotics Teams*
-*   Architected algorithms and avionics logic for multiple rocket teams, successfully contributing to the manufacturing, launch, and recovery operations.
-*   Developed autonomous capabilities and perception pipelines for unmanned aerial vehicles (UAVs) in a combat drone team setting.
-*   Contributed to the software architecture and control systems for unmanned ground vehicles (UGVs).
-*   Gained practical experience in integrating hardware with software, working with ROS, and deploying machine learning models on edge devices for real-time target detection and navigation.
+**Autonomous Systems Development Member — Pars Team IZTECH (TEKNOFEST Autonomous Unmanned Ground Vehicle)** · 2025
+* Worked on Gazebo simulation, and OpenCV- and YOLO-based image processing and object detection for an unmanned ground vehicle.
+* Prepared technical documentation for autonomous subsystem requirements and contributed to completing the Critical Design Report.
 
----
+**Software and Hardware Lead — İYTE ANKA Team (TEKNOFEST Air Defense Systems Competition)** · 2024
+* Set up Gazebo and MissionPlanner on Ubuntu for flight simulation and mission planning.
+* Standardized the team's development environment with Docker and Git, and managed version control and software integration.
 
-### Tech Stack
+**Avionics Member (2022), Multidisciplinary Systems Lead (2023) — Helyak Rocket Team** · 2022–2023
+* Contributed to avionics subsystem development, integration, and field testing; the team placed 9th in Türkiye in 2022.
+* Managed design, software, production, and testing across mechanical and electronic components; the team placed 6th in Türkiye in 2023.
 
-**Languages**
+### Skills
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+**Programming Languages**  
+C · C++ · Python
 
-**Robotics & AI**
+**Computer Vision & Autonomy**  
+OpenCV · YOLO · ROS (Beginner) · Gazebo · MissionPlanner
 
-![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
-![Gazebo](https://img.shields.io/badge/Gazebo-FF6E00?style=flat-square&logo=gazebo&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+**Embedded Systems & Hardware**  
+Arduino · ESP32 · KiCad · Avionics · System Integration · Production & Testing
 
-**Data & Tools**
+**Systems & Collaboration Tools**  
+Linux (Ubuntu) · Docker · Git · Notion · Trello
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
+**Leadership & Reporting**  
+Technical Team Management · Multidisciplinary Integration · Technical Reporting (ÖTR / KTR)
 
 ### GitHub Activity
 
@@ -73,4 +71,3 @@ I enjoy working on projects that solve real problems. Whether it is building off
     <img src="https://img.shields.io/badge/Let's%20connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
-
