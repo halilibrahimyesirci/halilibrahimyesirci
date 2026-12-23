@@ -16,29 +16,9 @@
 
 I’m a Computer Engineering student at Istanbul Technical University. I’ve contributed to avionics integration and autonomous vehicle projects, and coordinated an 11-person rocket team.
 
-### Experience & Projects
+### Experience
 
-**Active Team Member — Vefa Aviation Unmanned Systems Team** · 2026–Present
-* Designed the first prototype of an SMD PCB for a scientific payload using KiCad and initiated its production.
-* Researched the scientific payload to define its mission scenario and measurement requirements.
-* Responsible for embedded software development and preparing integration and testing after board production.
-
-**Former Team Captain — VULPES Rocket Team (TEKNOFEST Medium-Altitude Rocket Competition)** · 2025
-* Coordinated the technical work of an 11-member rocket team and led preparations for a flight-ready rocket.
-* Responsible for avionics hardware-software integration and the ground-station GUI.
-* Coordinated preliminary and critical design reporting; the team placed 17th and 6th, respectively.
-
-**Autonomous Systems Development Member — Pars Team IZTECH (TEKNOFEST Autonomous Unmanned Ground Vehicle)** · 2025
-* Worked on Gazebo simulation, and OpenCV- and YOLO-based image processing and object detection for an unmanned ground vehicle.
-* Prepared technical documentation for autonomous subsystem requirements and contributed to completing the Critical Design Report.
-
-**Software and Hardware Lead — İYTE ANKA Team (TEKNOFEST Air Defense Systems Competition)** · 2024
-* Set up Gazebo and MissionPlanner on Ubuntu for flight simulation and mission planning.
-* Standardized the team's development environment with Docker and Git, and managed version control and software integration.
-
-**Avionics Member (2022), Multidisciplinary Systems Lead (2023) — Helyak Rocket Team** · 2022–2023
-* Contributed to avionics subsystem development, integration, and field testing; the team placed 9th in Türkiye in 2022.
-* Managed design, software, production, and testing across mechanical and electronic components; the team placed 6th in Türkiye in 2023.
+Through student teams working on rockets, air defense, and autonomous vehicles, I’ve worked on avionics integration, embedded systems, simulation, and testing. These projects have given me hands-on experience in system integration and technical teamwork.
 
 ### Skills
 
